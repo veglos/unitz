@@ -1,0 +1,6 @@
+{
+  "version": 1,
+  "units": [
+    {"id": "goliath", "name": "Goliath", "manifest": "goliath/unit.json"}
+  ]
+}

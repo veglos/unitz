@@ -1,0 +1,103 @@
+{
+  "id": "goliath",
+  "name": "Goliath",
+  "version": 1,
+  "model": "goliath.glb",
+  "source": "goliath.blend",
+  "preview": "preview.png",
+  "video": "animations.mp4",
+  "fps": 30,
+  "forward": "+Z",
+  "up": "+Y",
+  "animations": {
+    "idle": {
+      "clip": "Idle",
+      "duration": 3.0,
+      "loop": true,
+      "frames": [
+        1,
+        91
+      ]
+    },
+    "walk": {
+      "clip": "Walk",
+      "duration": 1.2,
+      "loop": true,
+      "frames": [
+        92,
+        128
+      ],
+      "stride": 2.55,
+      "speed": 2.125
+    },
+    "run": {
+      "clip": "Run",
+      "duration": 0.8,
+      "loop": true,
+      "frames": [
+        129,
+        153
+      ],
+      "stride": 3.4,
+      "speed": 4.25
+    },
+    "turn": {
+      "clip": "Turn",
+      "duration": 1.6,
+      "loop": false,
+      "frames": [
+        154,
+        202
+      ],
+      "yawDegrees": 90,
+      "direction": "right",
+      "rootMotion": true
+    },
+    "attack": {
+      "clip": "Attack",
+      "duration": 1.2,
+      "loop": false,
+      "frames": [
+        203,
+        239
+      ],
+      "events": [
+        {
+          "time": 0.1,
+          "barrel": "Cannon.L"
+        },
+        {
+          "time": 0.3333333333333333,
+          "barrel": "Cannon.R"
+        },
+        {
+          "time": 0.5666666666666667,
+          "barrel": "Cannon.L"
+        },
+        {
+          "time": 0.8,
+          "barrel": "Cannon.R"
+        }
+      ]
+    },
+    "hit": {
+      "clip": "Hit",
+      "duration": 0.7,
+      "loop": false,
+      "frames": [
+        240,
+        261
+      ]
+    },
+    "death": {
+      "clip": "Death",
+      "duration": 2.0,
+      "loop": false,
+      "frames": [
+        262,
+        322
+      ],
+      "holdLastFrame": true
+    }
+  }
+}

@@ -1,3 +1,11 @@
 exports/
 references/*
 !references/.gitkeep
+
+# New unit assets, local manifests, and per-unit Blender scripts stay local.
+/library/*
+!/library/README.md
+!/library/index.json
+/models/*
+__pycache__/
+*.blend[0-9]*

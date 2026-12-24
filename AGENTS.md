@@ -1,6 +1,8 @@
 # UNITZ project instructions
 
-Read library/index.json and the relevant unit.json before integrating a unit. Use the published GLB from library. Follow library/README.md to rebuild all seven Goliath clips. The unitz.ps1 launcher builds only the walk for Goliath.
+Only version shared tooling, configuration, and documentation. Never stage, commit, or push unit files, unit-specific code, references, renders, or local catalog entries. Do not force-add ignored files. Existing tracked examples remain tracked, so stage shared files by explicit path and inspect the staged diff before committing. Keep all new unit-specific logic under models/ and all assets under library/<id>/.
+
+Discover local units by looking for library/*/unit.json. Keep library/index.json unchanged when adding units. Read the relevant unit.json and use its sibling GLB. Follow library/README.md to rebuild all seven Goliath clips. The unitz.ps1 launcher builds only the walk for Goliath.
 
 Create models/<name>.py with Blender Python, Z up and -Y forward. Run ./unitz.ps1 -Model name -Reference "path". The optional image is available as reference. Each model needs its own geometry code. The launcher prepares the camera, lights, exports and render.
 

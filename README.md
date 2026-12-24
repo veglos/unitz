@@ -12,7 +12,7 @@ This fan-made study of the StarCraft Goliath uses procedural geometry and rigid 
 
 ## Use a unit in your game
 
-1. Look up the unit in [the catalog](library/index.json).
+1. Find the unit in `library/<id>/unit.json`. The [published catalog](library/index.json) lists the original example. New units and their modeling scripts stay local and must be copied separately to other machines.
 2. Copy its GLB and unit.json into your game. Load the GLB with a glTF 2.0 loader that supports animated node transforms.
 3. Play a clip by its exact name. For movement speeds, weapon timing and root rotation, see the [integration guide](library/README.md).
 

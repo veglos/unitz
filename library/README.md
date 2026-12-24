@@ -1,6 +1,10 @@
 # Unit library
 
-Read [index.json](index.json) to find a unit by its stable ID. Resolve each manifest path relative to this directory. Resolve asset paths relative to the manifest. Give new units separate folders and verify the exported clips before adding them to the catalog.
+Read [index.json](index.json) for the published example. To discover all units on this machine, scan `library/*/unit.json` and read each manifest's ID. Resolve asset paths relative to the manifest.
+
+## Local units
+
+Keep each new unit in its own `library/<id>/` folder with a `unit.json` manifest. Store its Blender script in `models/<id>.py` and its input images in `references/`. Verify the exported clips before use. These new files stay local. Leave the published index unchanged. Git still tracks the original examples, so review staged paths before committing shared tooling.
 
 ## Goliath integration
 
